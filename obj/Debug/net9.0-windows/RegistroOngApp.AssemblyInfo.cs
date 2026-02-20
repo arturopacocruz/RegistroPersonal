@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RegistroOngApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bda2d8ad2f295e63c6542b3803e119f79c46ff62")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a374304dd348c970ab2ec89cc4c101117ab2540")]
 [assembly: System.Reflection.AssemblyProductAttribute("RegistroOngApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RegistroOngApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
